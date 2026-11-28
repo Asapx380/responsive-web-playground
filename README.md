@@ -1,39 +1,43 @@
 # Responsive Web Playground
 
-Landing page responsiva de prática (HTML + CSS), feita no início dos estudos de front-end.
+Landing page de estudo em HTML e CSS, com o tema fictício Wide Coverage. O projeto explora composição, tipografia, navegação por seções e adaptação para diferentes larguras de tela.
 
-## O que tem aqui
+## Escopo
 
-- Layout de marketing com header, hero e tipografia customizada
-- CSS puro (sem frameworks)
-- Estrutura simples para treinar responsividade e hierarquia visual
+- Página estática com hero, etapas de uso e links internos.
+- CSS puro e fonte Poppins carregada pelo Google Fonts.
+- Link para pular ao conteúdo e estilos de foco para navegação por teclado.
 
-## Como abrir
+O conteúdo demonstra uma interface: não há busca de corridas, cadastro, autenticação ou envio de formulário.
 
-Abra o `index.html` no navegador ou use um servidor local:
+## Executar localmente
+
+Abra `index.html` no navegador ou use Python:
 
 ```bash
-npx serve .
+python -m http.server 8080
 ```
 
-## Stack
+Abra `http://localhost:8080/`. Não há dependências npm ou etapa de build.
 
-- HTML5
-- CSS3
-- Google Fonts
+## Validação
 
-## Observação
+Com Node.js 22 ou superior:
 
-Este repositório é um playground de estudo. Para projetos com deploy e stack mais completa, veja:
+```bash
+node scripts/check-static.mjs index.html
+```
 
-- [pix-raffle-web](https://github.com/Asapx380/pix-raffle-web)
-- [currency-converter](https://github.com/Asapx380/currency-converter)
-- [ai-landing-page-generator](https://github.com/Asapx380/ai-landing-page-generator)
+O comando confere referências locais e destinos dos links internos; também roda no GitHub Actions. A revisão visual deve cobrir celular, computador, ampliação de texto e navegação pelo teclado. Sem acesso ao Google Fonts, a página usa a fonte de fallback definida no CSS.
+
+## Estrutura
+
+```text
+index.html  Conteúdo e navegação
+styles.css  Layout e responsividade
+img/        Ilustração da página
+```
 
 ## Licença
 
-MIT
-
-## Validação visual
-
-Confira o menu e os links internos pelo teclado, o layout em telas de celular e computador, a ampliação do texto e a preferência de movimento reduzido. A página apresenta um exercício de interface; não contém autenticação, cadastro ou envio de formulário.
+[MIT](LICENSE).
